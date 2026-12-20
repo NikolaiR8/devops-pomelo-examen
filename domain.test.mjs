@@ -41,7 +41,3 @@ test('calcula el porcentaje de uso real, incluso por encima del 100 %', () => {
   assert.equal(calculate(30,2),25)
   assert.equal(calculate(150,1),250)
 })
-
-test('prueba temporal para demostrar bloqueo de despliegue', () => {
-  assert.equal(1, 2)
-})
