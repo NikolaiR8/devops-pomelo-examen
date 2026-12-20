@@ -33,6 +33,7 @@ main { padding:36px 0 24px }
 .tag::first-letter { text-transform:uppercase }
 h1,h2 { font-family:"Segoe UI Variable Display","Segoe UI",system-ui,sans-serif; line-height:1.18 }
 h1 { margin-top:5px; font-size:clamp(1.85rem,3.2vw,2.6rem); letter-spacing:-1.45px; font-weight:680 }
+.version-badge { display:inline-flex; vertical-align:middle; margin-left:8px; padding:.45em .7em; border:1px solid #d5e4d8; border-radius:999px; background:#e8f1e4; color:var(--forest); font-size:.36em; font-weight:700; letter-spacing:.02em; line-height:1 }
 h2 { font-size:21px; letter-spacing:-.6px; font-weight:650 }
 .grid { display:grid; grid-template-columns:minmax(0,1.36fr) minmax(390px,1fr); gap:20px }
 section,dialog { background:var(--paper); border:1px solid var(--line); border-radius:19px; padding:24px 26px; box-shadow:0 2px 4px #192f2110 }
@@ -68,6 +69,12 @@ article+article,.row+.row { border-top:1px solid #e9efeb }
 .track div { background:var(--accent); height:100%; border-radius:inherit }
 .caption { font-size:12px }
 .caption b { font-weight:600 }
+.usage-details { display:flex; align-items:center; gap:8px }
+.usage-status { display:inline-flex; align-items:center; border-radius:999px; padding:3px 8px; font-size:11px; font-weight:650; line-height:1.2; white-space:nowrap }
+.usage-status--safe { background:#e5f4e9; color:#17654d }
+.usage-status--warning { background:#fff0c2; color:#7d5200 }
+.usage-status--exceeded { background:#fde5e2; color:#9c302a }
+.remaining { white-space:nowrap }
 #sesiones { margin-top:20px }
 .filters { margin:20px 0 14px; flex-wrap:wrap }
 .filters input,.filters select { font-size:14px; max-width:100% }
@@ -122,6 +129,7 @@ input[type=color] { padding:3px }
   #stats small { font-size:11px }
   .day { font-size:11px }
   .day span { font-size:10px; text-align:center; line-height:1.1 }
+  .usage-details { gap:5px; flex-wrap:wrap; justify-content:flex-end }
   #sesiones { margin-top:14px }
   .filters { gap:8px }
   .filters input { flex-basis:100% }
@@ -139,4 +147,5 @@ input[type=color] { padding:3px }
   nav .timer svg { display:none }
   #stats strong { font-size:16px }
   #proyectos>.line,article>.line { flex-wrap:wrap }
+  .usage-details { gap:4px }
 }
